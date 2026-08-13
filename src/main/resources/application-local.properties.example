@@ -1,0 +1,7 @@
+# Copy to application-local.properties only for local experimentation; do not commit secrets.
+DB_URL=jdbc:mysql://localhost:3306/jobtracker?useSSL=false&serverTimezone=UTC
+DB_USERNAME=root
+DB_PASSWORD=your_password
+API_KEY=your_private_api_key
+GEMINI_API_KEY=your_gemini_key
+CANDIDATE_PROFILE=Your resume skills/profile text here
