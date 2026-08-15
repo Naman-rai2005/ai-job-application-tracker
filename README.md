@@ -576,8 +576,15 @@ Expected:
 }
 ```
 
-> **Deployment URL:** Will be added after the final Railway deployment is completed.
+## Deployment
 
+The application is deployed on Railway.
+
+**Production API:**  
+https://ai-job-application-tracker-production-8f7a.up.railway.app
+
+**Swagger UI:**  
+https://ai-job-application-tracker-production-8f7a.up.railway.app/swagger-ui/index.html
 ---
 
 ## 🧠 Key Engineering Decisions
@@ -715,32 +722,6 @@ The current project intentionally keeps this layer lightweight while demonstrati
 - 🔄 Gemini retry and timeout policies
 - 🚦 Resilience4j circuit breaker
 - 📈 Production monitoring and observability
-
----
-
-## 🛣️ Project Status
-
-| Area | Status |
-|---|---|
-| Spring Boot REST API | ✅ Complete |
-| MySQL persistence | ✅ Complete |
-| JPA/Hibernate relationships | ✅ Complete |
-| DTO-based API | ✅ Complete |
-| Bean Validation | ✅ Complete |
-| Global exception handling | ✅ Complete |
-| API-key authentication | ✅ Complete |
-| Pagination & filtering | ✅ Complete |
-| Swagger/OpenAPI | ✅ Complete |
-| JUnit + Mockito | ✅ Complete |
-| Gemini API integration | ✅ Complete |
-| Environment configuration | ✅ Complete |
-| GitHub repository | ✅ Complete |
-| Architecture diagram | ✅ Complete |
-| Swagger screenshot | 🔄 In progress |
-| AI analysis screenshot | 🔄 In progress |
-| Database screenshot | 🔄 In progress |
-| Railway deployment | 🔄 In progress |
-| Production observability | 🔮 Future |
 
 ---
 
